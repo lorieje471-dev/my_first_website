@@ -56,14 +56,28 @@
         text-align: center;
         padding: 20px;
     }
-</style>
+</style>.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 15px;
+}
 </head>
 
 <body>
 <header>
+         <img src="profile.jpg"
+         alt="Lorieje Mainza"
+         class="profile-picture">
+
     <h1>HELLO, I'M LORIEJE MAINZA!</h1>
+
     <h3>BSMX STUDENT</h3>
+
     <p>Welcome to My Personal Portfolio</p>
+
 </header>
 
 <nav>
