@@ -1,16 +1,19 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>Lorieje Mainza | Student Portfolio</title>
+    <title>Lorieje Mainza | Personal Portfolio</title>
 
     <meta name="description"
-          content="The personal student portfolio of Lorieje Mainza, a BSMX student.">
+          content="Personal portfolio of Lorieje Mainza, a second-year BSMX student at Cebu Technological University.">
 
     <style>
+
         /* GENERAL SETTINGS */
 
         * {
@@ -22,22 +25,23 @@
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background: #f5f7fb;
-            color: #263449;
+            background-color: #FAF8F4;
+            color: #493F35;
             line-height: 1.7;
         }
 
         :root {
-            --navy: #142b49;
-            --blue: #315b88;
-            --light: #f5f7fb;
-            --white: #ffffff;
+            --beige: #D8C6AA;
+            --dark-beige: #A88E6B;
+            --cream: #FAF8F4;
+            --white: #FFFFFF;
+            --dark: #493F35;
         }
 
-        /* NAVIGATION */
+        /* NAVIGATION BAR */
 
         nav {
-            background: var(--navy);
+            background: #FFFFFF;
             padding: 18px 8%;
             display: flex;
             justify-content: space-between;
@@ -45,12 +49,14 @@
             position: sticky;
             top: 0;
             z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
         }
 
         .logo {
-            color: white;
-            font-size: 21px;
+            font-size: 22px;
             font-weight: bold;
+            color: var(--dark);
+            letter-spacing: 2px;
         }
 
         nav ul {
@@ -60,14 +66,14 @@
         }
 
         nav a {
-            color: white;
             text-decoration: none;
+            color: var(--dark);
             font-size: 14px;
             transition: 0.3s;
         }
 
         nav a:hover {
-            color: #a9c9ef;
+            color: var(--dark-beige);
         }
 
         /* HOME SECTION */
@@ -75,71 +81,70 @@
         .home {
             min-height: 580px;
             padding: 75px 8%;
-            background: linear-gradient(135deg, #142b49, #315b88);
-            color: white;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 40px;
+            background: #F0E9DE;
         }
 
         .home-text {
             max-width: 600px;
         }
 
-        .home-text .welcome {
-            color: #b9d7fa;
-            letter-spacing: 3px;
+        .welcome {
+            letter-spacing: 4px;
             font-size: 13px;
             font-weight: bold;
+            color: #967D5E;
         }
 
         .home h1 {
-            font-size: clamp(36px, 6vw, 58px);
+            font-size: clamp(38px, 6vw, 60px);
             line-height: 1.2;
+            color: #493F35;
             margin: 15px 0;
         }
 
         .home h2 {
             font-size: 23px;
-            color: #d6e6fa;
             font-weight: normal;
+            color: #967D5E;
         }
 
         .home p {
             margin: 20px 0;
-            color: #e0eaf6;
         }
 
         .profile {
-            width: 245px;
-            height: 245px;
+            width: 250px;
+            height: 250px;
             border-radius: 50%;
             object-fit: cover;
-            border: 6px solid white;
-            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            border: 7px solid white;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
         }
 
         .button {
             display: inline-block;
-            background: white;
-            color: var(--navy);
+            background: #A88E6B;
+            color: white;
             text-decoration: none;
-            padding: 12px 25px;
-            border-radius: 6px;
-            font-weight: bold;
+            padding: 12px 28px;
+            border-radius: 5px;
             margin-top: 10px;
+            transition: 0.3s;
         }
 
         .button:hover {
-            background: #dce9f8;
+            background: #493F35;
         }
 
-        /* GENERAL SECTION */
+        /* GENERAL SECTIONS */
 
         section {
             padding: 75px 8%;
-            scroll-margin-top: 65px;
+            scroll-margin-top: 75px;
         }
 
         .section-title {
@@ -149,12 +154,11 @@
 
         .section-title h2 {
             font-size: 32px;
-            color: var(--navy);
+            color: #493F35;
         }
 
         .section-title p {
-            color: #718096;
-            margin-top: 5px;
+            color: #907E69;
         }
 
         .content {
@@ -162,34 +166,64 @@
             margin: auto;
         }
 
-        /* ABOUT */
+        /* ABOUT ME */
 
         .about-card {
             background: white;
             padding: 35px;
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
             text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
         /* EDUCATION */
 
         #education {
-            background: white;
+            background: #F0E9DE;
         }
 
         .education-card {
-            background: #f5f7fb;
-            border-left: 5px solid var(--blue);
-            padding: 25px;
+            background: white;
+            padding: 30px;
+            border-left: 5px solid #A88E6B;
             border-radius: 8px;
         }
 
         .education-card h3 {
-            color: var(--navy);
+            color: #493F35;
+            margin-bottom: 10px;
+        }
+
+        /* HOBBIES */
+
+        .hobbies-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .hobby-card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .hobby-card span {
+            font-size: 35px;
+        }
+
+        .hobby-card h3 {
+            margin: 12px 0;
+            color: #493F35;
         }
 
         /* SKILLS */
+
+        #skills {
+            background: #F0E9DE;
+        }
 
         .skills-grid {
             display: grid;
@@ -199,25 +233,19 @@
 
         .skill {
             background: white;
+            padding: 22px 12px;
             text-align: center;
-            padding: 25px 15px;
             border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
             font-weight: bold;
-            color: var(--navy);
         }
 
         .skill span {
             display: block;
-            font-size: 28px;
+            font-size: 27px;
             margin-bottom: 8px;
         }
 
         /* PROJECTS */
-
-        #projects {
-            background: white;
-        }
 
         .project-grid {
             display: grid;
@@ -226,36 +254,40 @@
         }
 
         .project-card {
-            background: #f5f7fb;
+            background: white;
             padding: 25px;
             border-radius: 10px;
-            border-bottom: 4px solid var(--blue);
+            border-bottom: 4px solid #D8C6AA;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
         }
 
         .project-card h3 {
-            color: var(--navy);
             margin-bottom: 10px;
         }
 
         /* CONTACT */
 
+        #contact {
+            background: #F0E9DE;
+        }
+
         .contact-card {
             background: white;
-            padding: 30px;
+            padding: 35px;
             text-align: center;
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
         .contact-card a {
-            color: var(--blue);
+            color: #967D5E;
             font-weight: bold;
+            text-decoration: none;
         }
 
         /* FOOTER */
 
         footer {
-            background: var(--navy);
+            background: #493F35;
             color: white;
             text-align: center;
             padding: 25px;
@@ -289,22 +321,24 @@
             }
 
             .profile {
-                width: 180px;
-                height: 180px;
+                width: 185px;
+                height: 185px;
+            }
+
+            .hobbies-grid,
+            .project-grid {
+                grid-template-columns: 1fr;
             }
 
             .skills-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .project-grid {
-                grid-template-columns: 1fr;
-            }
-
             section {
                 padding: 55px 6%;
             }
         }
+
     </style>
 </head>
 
@@ -313,16 +347,19 @@
     <!-- NAVIGATION -->
 
     <nav>
+
         <div class="logo">LORIEJE.</div>
 
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+
     </nav>
 
     <!-- HOME -->
@@ -331,28 +368,33 @@
 
         <div class="home-text">
 
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <p class="welcome">
+                WELCOME TO MY PERSONAL PORTFOLIO
+            </p>
 
-            <h1>Hello, I'm<br>Lorieje Mainza.</h1>
+            <h1>
+                Hello, I'm<br>
+                Lorieje Mainza.
+            </h1>
 
-            <h2>BSMX Student</h2>
+            <h2>BSMX Student | 2nd Year</h2>
 
             <p>
-                Welcome to my personal portfolio!
-                This website is a collection of my
-                background, education, skills,
-                projects, and learning experiences.
+                A student of Cebu Technological University
+                who is passionate about learning,
+                discovering new experiences,
+                and developing personal skills.
             </p>
 
             <a href="#about" class="button">
-                Discover More
+                Explore My Portfolio
             </a>
 
         </div>
 
         <img
             src="profile.jpg"
-            alt="Profile picture of Lorieje Mainza"
+            alt="Lorieje Mainza Profile Picture"
             class="profile"
         >
 
@@ -373,20 +415,23 @@
 
                 <p>
                     Hello! My name is Lorieje Mainza,
-                    and I am a student taking up BSMX.
+                    and I am currently a second-year
+                    BSMX student at Cebu Technological University.
 
-                    I am a dedicated learner who believes
-                    in the importance of education,
-                    personal growth, and continuous learning.
+                    I am a dedicated student who values
+                    education, personal development,
+                    and continuous learning.
 
-                    I enjoy discovering new things,
-                    developing my abilities, and
-                    gaining experiences that will
-                    help me achieve my future goals.
+                    I enjoy listening to music,
+                    participating in sports,
+                    and exploring activities that
+                    help me grow as an individual.
 
-                    Through this portfolio, I want
-                    to share my journey as a student
-                    and showcase the things I have learned.
+                    I believe that every experience
+                    is an opportunity to learn something new.
+                    My goal is to improve my knowledge,
+                    develop my abilities, and achieve
+                    success in my future career.
                 </p>
 
             </div>
@@ -401,35 +446,110 @@
 
         <div class="section-title">
             <h2>My Education</h2>
-            <p>My academic background</p>
+            <p>My academic journey</p>
         </div>
 
         <div class="content">
 
             <div class="education-card">
 
-                <h3>BSMX Student</h3>
+                <h3>Cebu Technological University</h3>
 
                 <p>
-                    <strong>Program:</strong> BSMX
+                    <strong>Course:</strong> BSMX
                 </p>
 
                 <p>
-                    <strong>School:</strong>
-                    CEBU TECHNOLOGICAL UNIVERSITY 
+                    <strong>Year Level:</strong> 2nd Year
                 </p>
 
                 <p>
-                    <strong>Year Level:</strong>
-                    2ND YEAR
+                    <strong>Institution:</strong>
+                    Cebu Technological University
                 </p>
 
                 <p>
                     <strong>Academic Goal:</strong>
-                    To continue learning,
-                    improve my knowledge,
-                    and become successful in my chosen field.
+                    To continue learning, gain knowledge,
+                    improve my skills, and become
+                    successful in my chosen field.
                 </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HOBBIES AND INTERESTS -->
+
+    <section id="hobbies">
+
+        <div class="section-title">
+            <h2>My Hobbies & Interests</h2>
+            <p>The things I enjoy doing</p>
+        </div>
+
+        <div class="content">
+
+            <div class="hobbies-grid">
+
+                <div class="hobby-card">
+
+                    <span>🎵</span>
+
+                    <h3>Music</h3>
+
+                    <p>
+                        I enjoy listening to music,
+                        especially Angels.
+                        Music helps me relax
+                        and enjoy my free time.
+                    </p>
+
+                </div>
+
+                <div class="hobby-card">
+
+                    <span>🏐</span>
+
+                    <h3>Sepak Takraw</h3>
+
+                    <p>
+                        I enjoy playing sepak takraw
+                        because it develops teamwork,
+                        coordination, and discipline.
+                    </p>
+
+                </div>
+
+                <div class="hobby-card">
+
+                    <span>🏐</span>
+
+                    <h3>Volleyball</h3>
+
+                    <p>
+                        Volleyball allows me to
+                        enjoy teamwork, communication,
+                        and friendly competition.
+                    </p>
+
+                </div>
+
+                <div class="hobby-card">
+
+                    <span>🚴</span>
+
+                    <h3>Cycling</h3>
+
+                    <p>
+                        Cycling is one of my favorite
+                        activities because I enjoy
+                        exploring and spending time outdoors.
+                    </p>
+
+                </div>
 
             </div>
 
@@ -472,7 +592,7 @@
 
                 <div class="skill">
                     <span>📚</span>
-                    Learning
+                    Willingness to Learn
                 </div>
 
                 <div class="skill">
@@ -492,7 +612,7 @@
 
         <div class="section-title">
             <h2>My Projects</h2>
-            <p>Some of my learning experiences</p>
+            <p>My academic and personal activities</p>
         </div>
 
         <div class="content">
@@ -501,48 +621,48 @@
 
                 <div class="project-card">
 
-                    <h3>School Activities</h3>
+                    <h3>Academic Activities</h3>
 
                     <p>
-                        A collection of my school
-                        assignments, activities,
-                        and academic outputs.
+                        My school assignments,
+                        activities, and academic outputs
+                        that demonstrate my learning.
                     </p>
 
                 </div>
 
                 <div class="project-card">
 
-                    <h3>Personal Portfolio</h3>
+                    <h3>Personal Portfolio Website</h3>
 
                     <p>
-                        My first personal website
-                        developed using HTML and CSS
-                        and published through GitHub Pages.
+                        My personal website created
+                        using HTML and CSS and published
+                        through GitHub Pages.
                     </p>
 
                 </div>
 
                 <div class="project-card">
 
-                    <h3>Group Projects</h3>
+                    <h3>Group Activities</h3>
 
                     <p>
-                        Collaborative activities
-                        that helped me improve my
-                        communication and teamwork skills.
+                        Collaborative school projects
+                        that help me develop teamwork
+                        and communication skills.
                     </p>
 
                 </div>
 
                 <div class="project-card">
 
-                    <h3>Personal Development</h3>
+                    <h3>Sports Activities</h3>
 
                     <p>
-                        My continuous efforts to
-                        gain knowledge, learn new skills,
-                        and improve myself.
+                        My participation and interest
+                        in sepak takraw, volleyball,
+                        and cycling.
                     </p>
 
                 </div>
@@ -573,15 +693,19 @@
                 </p>
 
                 <p>
+                    School: Cebu Technological University
+                </p>
+
+                <p>
                     Email:
-                    <a href="mailto:your@email.com">
-                        lorieje471@email.com
+                    <a href="mailto:lorieje471@gmail.com">
+                        lorieje471@gmail.com
                     </a>
                 </p>
 
                 <p>
-                    Thank you for visiting
-                    my personal portfolio!
+                    Thank you for visiting my portfolio.
+                    I appreciate your time!
                 </p>
 
             </div>
@@ -600,11 +724,11 @@
         </p>
 
         <p>
-            Personal Student Portfolio |
-            Designed with HTML and CSS
+            BSMX Student | Cebu Technological University
         </p>
 
     </footer>
 
 </body>
+
 </html>
