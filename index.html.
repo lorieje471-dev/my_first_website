@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lorieje Mainza | Student Portfolio</title>
+
+    <meta name="description"
+          content="The personal student portfolio of Lorieje Mainza, a BSMX student.">
+
+    <style>
+        /* GENERAL SETTINGS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fb;
+            color: #263449;
+            line-height: 1.7;
+        }
+
+        :root {
+            --navy: #142b49;
+            --blue: #315b88;
+            --light: #f5f7fb;
+            --white: #ffffff;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background: var(--navy);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: white;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a9c9ef;
+        }
+
+        /* HOME SECTION */
+
+        .home {
+            min-height: 580px;
+            padding: 75px 8%;
+            background: linear-gradient(135deg, #142b49, #315b88);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .home-text {
+            max-width: 600px;
+        }
+
+        .home-text .welcome {
+            color: #b9d7fa;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .home h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .home h2 {
+            font-size: 23px;
+            color: #d6e6fa;
+            font-weight: normal;
+        }
+
+        .home p {
+            margin: 20px 0;
+            color: #e0eaf6;
+        }
+
+        .profile {
+            width: 245px;
+            height: 245px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid white;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+        }
+
+        .button {
+            display: inline-block;
+            background: white;
+            color: var(--navy);
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background: #dce9f8;
+        }
+
+        /* GENERAL SECTION */
+
+        section {
+            padding: 75px 8%;
+            scroll-margin-top: 65px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: var(--navy);
+        }
+
+        .section-title p {
+            color: #718096;
+            margin-top: 5px;
+        }
+
+        .content {
+            max-width: 950px;
+            margin: auto;
+        }
+
+        /* ABOUT */
+
+        .about-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        /* EDUCATION */
+
+        #education {
+            background: white;
+        }
+
+        .education-card {
+            background: #f5f7fb;
+            border-left: 5px solid var(--blue);
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .education-card h3 {
+            color: var(--navy);
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .skill {
+            background: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            font-weight: bold;
+            color: var(--navy);
+        }
+
+        .skill span {
+            display: block;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        /* PROJECTS */
+
+        #projects {
+            background: white;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #f5f7fb;
+            padding: 25px;
+            border-radius: 10px;
+            border-bottom: 4px solid var(--blue);
+        }
+
+        .project-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+
+        .contact-card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .contact-card a {
+            color: var(--blue);
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px 5%;
+            }
+
+            nav ul {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 55px 7%;
+            }
+
+            .profile {
+                width: 180px;
+                height: 180px;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <div class="logo">LORIEJE.</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+
+    <header class="home" id="home">
+
+        <div class="home-text">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm<br>Lorieje Mainza.</h1>
+
+            <h2>BSMX Student</h2>
+
+            <p>
+                Welcome to my personal portfolio!
+                This website is a collection of my
+                background, education, skills,
+                projects, and learning experiences.
+            </p>
+
+            <a href="#about" class="button">
+                Discover More
+            </a>
+
+        </div>
+
+        <img
+            src="profile.jpg"
+            alt="Profile picture of Lorieje Mainza"
+            class="profile"
+        >
+
+    </header>
+
+    <!-- ABOUT ME -->
+
+    <section id="about">
+
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Get to know me better</p>
+        </div>
+
+        <div class="content">
+
+            <div class="about-card">
+
+                <p>
+                    Hello! My name is Lorieje Mainza,
+                    and I am a student taking up BSMX.
+
+                    I am a dedicated learner who believes
+                    in the importance of education,
+                    personal growth, and continuous learning.
+
+                    I enjoy discovering new things,
+                    developing my abilities, and
+                    gaining experiences that will
+                    help me achieve my future goals.
+
+                    Through this portfolio, I want
+                    to share my journey as a student
+                    and showcase the things I have learned.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <div class="section-title">
+            <h2>My Education</h2>
+            <p>My academic background</p>
+        </div>
+
+        <div class="content">
+
+            <div class="education-card">
+
+                <h3>BSMX Student</h3>
+
+                <p>
+                    <strong>Program:</strong> BSMX
+                </p>
+
+                <p>
+                    <strong>School:</strong>
+                    CEBU TECHNOLOGICAL UNIVERSITY 
+                </p>
+
+                <p>
+                    <strong>Year Level:</strong>
+                    2ND YEAR
+                </p>
+
+                <p>
+                    <strong>Academic Goal:</strong>
+                    To continue learning,
+                    improve my knowledge,
+                    and become successful in my chosen field.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <div class="section-title">
+            <h2>My Skills</h2>
+            <p>My abilities and strengths</p>
+        </div>
+
+        <div class="content">
+
+            <div class="skills-grid">
+
+                <div class="skill">
+                    <span>💬</span>
+                    Communication
+                </div>
+
+                <div class="skill">
+                    <span>🤝</span>
+                    Teamwork
+                </div>
+
+                <div class="skill">
+                    <span>⏰</span>
+                    Time Management
+                </div>
+
+                <div class="skill">
+                    <span>💡</span>
+                    Problem Solving
+                </div>
+
+                <div class="skill">
+                    <span>📚</span>
+                    Learning
+                </div>
+
+                <div class="skill">
+                    <span>🎯</span>
+                    Responsibility
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <div class="section-title">
+            <h2>My Projects</h2>
+            <p>Some of my learning experiences</p>
+        </div>
+
+        <div class="content">
+
+            <div class="project-grid">
+
+                <div class="project-card">
+
+                    <h3>School Activities</h3>
+
+                    <p>
+                        A collection of my school
+                        assignments, activities,
+                        and academic outputs.
+                    </p>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        My first personal website
+                        developed using HTML and CSS
+                        and published through GitHub Pages.
+                    </p>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>Group Projects</h3>
+
+                    <p>
+                        Collaborative activities
+                        that helped me improve my
+                        communication and teamwork skills.
+                    </p>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>Personal Development</h3>
+
+                    <p>
+                        My continuous efforts to
+                        gain knowledge, learn new skills,
+                        and improve myself.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <div class="section-title">
+            <h2>Contact Me</h2>
+            <p>Let's connect!</p>
+        </div>
+
+        <div class="content">
+
+            <div class="contact-card">
+
+                <h3>Lorieje Mainza</h3>
+
+                <p>
+                    Course: BSMX
+                </p>
+
+                <p>
+                    Email:
+                    <a href="mailto:your@email.com">
+                        lorieje471@email.com
+                    </a>
+                </p>
+
+                <p>
+                    Thank you for visiting
+                    my personal portfolio!
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Lorieje Mainza.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Personal Student Portfolio |
+            Designed with HTML and CSS
+        </p>
+
+    </footer>
+
+</body>
+</html>
